@@ -1,2 +1,8 @@
-# wild-adventure
-A game for libGDX Jam 39
+## Wild Adventure
+
+A game developed in Java using the libGDX framework.
+
+* `core` - Core game logic.
+* `assets` - Textures, audio, and other.
+
+[itch.io](https://ostapkondur.itch.io/flappy-circle).
